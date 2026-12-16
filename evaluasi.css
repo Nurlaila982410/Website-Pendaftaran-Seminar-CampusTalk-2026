@@ -1,37 +1,36 @@
-
         body {
             font-family: Cambria, serif;
             background-color: #eaf4ff;
-            padding: 30px;
-        }
+            padding: 30px;}
+        
 
         h1 {
             text-align: center;
             color: #003366;
             background-color: #b3d9ff;
-            padding: 20px;
-        }
+            padding: 20px;}
+        
 
         .formulir {
             background-color: white;
             width: 60%;
             margin: 30px auto;
             padding: 30px;
-            border-radius: 10px;
-        }
+            border-radius: 10px;}
+        
 
         label {
             display: block;
             margin-top: 15px;
-            font-weight: bold;
-        }
+            font-weight: bold;}
+        
 
         input, select, textarea {
             width: 100%;
             padding: 10px;
             margin-top: 5px;
-            box-sizing: border-box;
-        }
+            box-sizing: border-box;}
+        
 
         button {
             background-color: #003366;
@@ -39,6 +38,4 @@
             padding: 10px 20px;
             border: none;
             margin-top: 20px;
-            cursor: pointer;
-        }
-    
+            cursor: pointer;}

@@ -13,8 +13,7 @@ document.getElementById("formPembicara")
         nama: nama,
         email: email,
         whatsapp: whatsapp,
-        keahlian: keahlian
-    };
+        keahlian: keahlian};
 
     let pembaca = new FileReader();
 

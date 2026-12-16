@@ -11,6 +11,5 @@ function tampilData(event) {
     document.getElementById("email").innerHTML = data.get("email");
     document.getElementById("no_hp").innerHTML = data.get("no_hp");
     document.getElementById("alasan").innerHTML = data.get("alasan");
-
     document.getElementById("formulir").style.display = "none";
     document.getElementById("hasil").style.display = "block";}

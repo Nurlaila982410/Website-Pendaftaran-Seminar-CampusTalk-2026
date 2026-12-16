@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hasil Informasi Pembicara</title>
+    <link rel="stylesheet" href="index3.css">
 
 </head>
 
@@ -25,8 +26,7 @@
 
     <script>
         let data = JSON.parse(
-            sessionStorage.getItem("dataPembicara")
-        );
+            sessionStorage.getItem("dataPembicara"));
 
         let hasil = document.getElementById("hasil");
 
@@ -37,20 +37,17 @@
                 <p><b>Email:</b> ${data.email}</p>
                 <p><b>Nomor WhatsApp:</b> ${data.whatsapp}</p>
                 <p><b>Bidang Keahlian:</b> ${data.keahlian}</p>
-                <p><b>Foto Pembicara:</b></p>
-            `;
+                <p><b>Foto Pembicara:</b></p>`;
 
             let gambar = document.createElement("img");
             gambar.src = data.foto;
-            hasil.appendChild(gambar);
-
-        } else {
+            hasil.appendChild(gambar);} 
+            
+            else {
 
             hasil.innerHTML = `
                 <p>Data belum tersedia. Silakan isi formulir terlebih dahulu.</p>
-            `;
-
-        }
+            `;}
     </script>
 
 </body>
